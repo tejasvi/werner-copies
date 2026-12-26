@@ -1,9 +1,9 @@
 # Undistillability of Werner states from three, four and five copies
 
-Programs and Lean 4 proofs for version 5 of the paper of this title. The paper and the full verification packages are
+Programs and Lean 4 proofs for version 6 of the paper of this title. The paper and the full verification packages are
 on Zenodo:
 
-- version 5: https://doi.org/10.5281/zenodo.23992387
+- version 6: https://doi.org/10.5281/zenodo.25668346
 - all versions: https://doi.org/10.5281/zenodo.23604343
 
 Each directory below is one package of that record, unpacked. The certificate and data files (`*.pkl`, `*.xz`, `*.npy`
@@ -29,7 +29,7 @@ describes (`release_lean/README.md`, `release_lean_k4/README_k4.md`); the README
 needs.
 
 The other packages need the files left out here, so check them from the archives. Download an archive from the
-[v5 release](https://github.com/tejasvi/werner-copies/releases/tag/v5) of this repository or from Zenodo, compare its
+[v6 release](https://github.com/tejasvi/werner-copies/releases/tag/v6) of this repository or from Zenodo, compare its
 SHA-256 with the list in the release notes, unpack it and follow its README:
 
     sha256sum release_k4.tar.gz
